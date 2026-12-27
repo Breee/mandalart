@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'mandalart-v1';
+const CACHE = 'mandalart-v2';
 const APP_SHELL = [
   './',
   './manifest.webmanifest',

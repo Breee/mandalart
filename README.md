@@ -12,7 +12,7 @@ Create a repository named `mandalart`. Push the contents of this directory, incl
 
 ## Data and printing
 
-The eight goals, 64 actions, priorities and year are automatically saved to localStorage, scoped to the site origin. Reset requires confirmation and retains the year. Export/import JSON to transfer data. Clearing browser data deletes your plan. No cloud synchronization. The print button opens the system print dialog: choose A4 portrait and disable headers/footers. The central 3×3 contains the eight goals and the year; outer grids contain actions. On narrow screens the editor becomes a card layout; swipe the preview horizontally.
+The eight goals, 64 actions, priorities, streak tracking and year are automatically saved to localStorage, scoped to the site origin. Reset requires confirmation and retains the year. Export/import JSON to transfer data. Clearing browser data deletes your plan. No cloud synchronization. Actions can be tracked as daily streaks and completed from their action grid or the streak dashboard; missed days reset the current streak and appear in red. The print button opens the system print dialog: choose A4 portrait and disable headers/footers. The central 3×3 contains the eight goals and the year; outer grids contain actions. On narrow screens the editor becomes a card layout; swipe the preview horizontally.
 
 ## Install as an app
 
