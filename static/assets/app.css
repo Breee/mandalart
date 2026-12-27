@@ -4,6 +4,7 @@
 .toolbar #reset{color:#a32b39}.toolbar #reset:hover{background:#fff0f1}.tile .form-control{font-size:inherit}.tile .form-check-input{flex-shrink:0;margin:0}.hero h1{font-weight:750}.tile.card{box-shadow:0 2px 6px #22232106}.toolbar .btn{font-size:13px}.toolbar .primary{background:#202420}.status .progress-bar{background:#bc493b}.brandmark{letter-spacing:.13em}@media print{.print-grid{box-sizing:border-box}}
 
 /* Responsive editor: preserve the matrix on large screens, use readable cards on phones. */
+.streak-dashboard{margin-top:28px}.streak-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.streak-empty{padding:20px;background:white;border:1px dashed var(--line);border-radius:12px}.streak-card{padding:16px;border:1px solid var(--line);border-radius:12px;background:white}.streak-card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.streak-title{min-width:0}.streak-title h3{margin-top:3px;font-size:20px;overflow-wrap:anywhere}.streak-area{display:block;color:var(--accent);font-size:10px;font-weight:750;letter-spacing:.1em;text-transform:uppercase}.streak-count{white-space:nowrap;color:#28713d}.streak-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:16px 0}.streak-day{display:flex;min-width:0;flex-direction:column;align-items:center;padding:7px 2px;border-radius:8px;background:#f0f2ef;color:var(--muted);line-height:1.1}.streak-day span{font-size:9px;text-transform:uppercase;font-weight:700}.streak-day strong{font-size:16px;margin:5px 0}.streak-day small{font-size:15px}.streak-day.success{background:#dff1e3;color:#176b2e}.streak-day.failed{background:#f8dddd;color:#a52c32}.streak-day.pending{border:1px solid var(--line)}.streak-last{font-size:12px;margin:8px 0 12px}.streak-toggle{font-size:12px;color:#28713d;display:flex;align-items:center;gap:4px}.streak-toggle input{accent-color:#28713d}.streak-card button:disabled{opacity:1;background:#dff1e3;border-color:#b9dbbf;color:#176b2e;cursor:default}
 @media screen and (max-width: 700px) {
  main{padding:16px 16px 40px} .hero h1{font-size:clamp(38px,10vw,64px)}
  .master,.actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -15,7 +16,7 @@
  .detail{padding:12px}.detail h2{font-size:23px}.toolbar{gap:8px}.toolbar #reset{margin-left:0}
  #year{min-height:44px;font-size:16px}.summary{font-size:13px}
  #preview{overflow:auto;max-width:100%;padding:12px}.print-grid{min-width:540px;max-width:none;width:100%}.cell{font-size:10px}
- .edition{font-size:10px}.brandmark{font-size:13px}
+ .edition{font-size:10px}.brandmark{font-size:13px}.streak-list{grid-template-columns:1fr}.streak-toggle{min-height:44px}.streak-card-head{align-items:flex-start}.streak-day{padding:7px 1px}
 }
 @media screen and (max-width:370px){.master,.actions{grid-template-columns:1fr}.tile{min-height:165px}.tile textarea{min-height:70px}}
 @media print{#preview{overflow:visible}.print-grid{min-width:0}.cell{overflow:hidden}}
