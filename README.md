@@ -14,6 +14,10 @@ Create a repository named `mandalart`. Push the contents of this directory, incl
 
 The eight goals, 64 actions, priorities and year are automatically saved to localStorage, scoped to the site origin. Reset requires confirmation and retains the year. Export/import JSON to transfer data. Clearing browser data deletes your plan. No cloud synchronization. The print button opens the system print dialog: choose A4 portrait and disable headers/footers. The central 3×3 contains the eight goals and the year; outer grids contain actions. On narrow screens the editor becomes a card layout; swipe the preview horizontally.
 
+## Install as an app
+
+The site includes an installable web app manifest and caches its app shell for offline use. After the first visit, use the browser's **Install app** or **Add to Home Screen** action.
+
 ## Source
 
 - `layouts/index.html`: HTML

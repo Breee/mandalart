@@ -32,11 +32,11 @@ self.addEventListener('fetch', event => {
     event.respondWith(
       fetch(event.request)
         .then(response => {
-          if (response.ok) {
-            const copy = response.clone();
-            caches.open(CACHE).then(cache => cache.put('./', copy));
-          }
-          return response;
+          if (!response.ok) return response;
+          const copy = response.clone();
+          return caches.open(CACHE)
+            .then(cache => cache.put('./', copy))
+            .then(() => response);
         })
         .catch(() => caches.match(event.request, { ignoreSearch: true })
           .then(response => response || caches.match('./')))
@@ -45,6 +45,14 @@ self.addEventListener('fetch', event => {
   }
 
   event.respondWith(
-    caches.match(event.request).then(response => response || fetch(event.request))
+    fetch(event.request)
+      .then(response => {
+        if (!response.ok) return response;
+        const copy = response.clone();
+        return caches.open(CACHE)
+          .then(cache => cache.put(event.request, copy))
+          .then(() => response);
+      })
+      .catch(() => caches.match(event.request))
   );
 });
